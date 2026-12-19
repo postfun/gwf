@@ -10,7 +10,9 @@
     <itunes:author>Grease, Wind, &amp; Fire</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <itunes:category text="Comedy" />
+    <itunes:category text="Comedy">
+      <itunes:category text="Improv" />
+    </itunes:category>
     <itunes:owner>
       <itunes:name>Grease, Wind, &amp; Fire</itunes:name>
       <itunes:email>greasewindfire@gmail.com</itunes:email>
@@ -18,90 +20,53 @@
 
     <item>
       <title>ShowBiz w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>We take it to good ol' Hollyweird in our minds as we discuss everything that we love about the industry. We meet some old friends, some new friends, and we even scat, don't be crass.</description>
       <pubDate>Wed, 24 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-11-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822460_5d19961efaf4908c93d9.mp3" length="92782529" type="audio/mpeg" />
     </item>
-    
+
     <item>
       <title>420 Holiblaze w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>Happy 4202024! We're so excited to take you into Chicago's famous 420 Holiblaze Party but we're havng some trouble getting in...Don't worry though, we met a super cool mom(cop?), a stoner who couldn't handle his greenery, and some of the shadiest dealers we've ever seen. Celebrate with us, because if you don't then it's just sad.</description>
       <pubDate>Wed, 17 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-10-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822453_4ff6f106cf2e48763592.mp3" length="90223373" type="audio/mpeg" />
     </item>
-    
+
     <item>
       <title>Amusement Parks w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>You must be this tall to listen. We talk theme parks, rides, and their subsequent deaths. We meet a tycoon and his business partner, overhear an arguement, plus there's a game to make it more fun. Please keep your headphones on and your serving of funnel cake healthy for the duration of the podcast. MmmMmm.</description>
       <pubDate>Wed, 10 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-9-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822435_bd3c4c5a228704274aad.mp3" length="94146511" type="audio/mpeg" />
     </item>
-    
+
     <item>
       <title>Road Trip w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>We take to the open road---spiritually---to discuss our favorite good ol' fashioned family activity, road trips! We discuss our favorite road trip snacks and destinations, we meet a Long-Haul Trucker, and take a journey into the land of Spec Scripts at everyone but Connor's dismay. If we get lost we may call you for directions, it'll just be from an unknown number.</description>
       <pubDate>Wed, 03 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-8-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822405_5c743e859f688b47568d.mp3" length="102029057" type="audio/mpeg" />
     </item>
-    
+
     <item>
       <title>Dreams w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>Throw back some NyQuil and come on a journey with us. We'll take you deep into our subconcious as we discuss dreams, sleep paralysis demons, reoccurring nightmares, interpretations, and even a frank discussion between friends. Now, that's the dream! Join the dreamscape just this once...</description>
       <pubDate>Wed, 27 Mar 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-7-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822386_befae57df17dba85871d.mp3" length="93711292" type="audio/mpeg" />
     </item>
-    
+
     <item>
       <title>Cereal w/GW&amp;F</title>
+      <link>https://postfun.github.io/gwf/index.html</link>
       <description>What's that in your bowl?! It's three sweet little silly geese just floating in some nice milk. That's right, no Connor on this piece. This week we cover the only crunchy breakfast food, cereal. We play FMK with the mascots, create a cinematic universe, and even meet Snap, Crackle, and Pop's little brother, Splat! You can find a soy version of this episode on our LinkedIn if you're lactose intolerant, but you CAN'T have this episode dry.</description>
       <pubDate>Wed, 20 Mar 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-6-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822366_a6ddd58a06ccefe418b6.mp3" length="90709517" type="audio/mpeg" />
-    </item>
-    
-    <item>
-      <title>Pets w/GW&amp;F</title>
-      <description>CATS. DOGS. RATS. FROGS. BIRDS. MICE. CHINCHILLAS. BITES. CUDDLES. RUBBINGS. SNUGGLES. PETTING. Sorry, it's about pets, I realized that rhymed at first and then I went too far. We talk our past furry friends, interview the worlds oldest hamster, Snoopy, and meet an all new creature courtesy of our friends in New Mexico.</description>
-      <pubDate>Wed, 13 Mar 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-5-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822350_303dade0bf67237c4efe.mp3" length="102448369" type="audio/mpeg" />
-    </item>
-    
-    <item>
-      <title>The Ocean w/GW&amp;F</title>
-      <description>We've taken to the sea this week to discuss the best and most interesting parts of the ocean. From many miles below the surface, within a submarine, we chat about monsters, tragedies, hauntings, and even destiny. An old french ghost couldn't hate this episode if they tried, that's a guarantee!</description>
-      <pubDate>Wed, 06 Mar 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-4-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822325_303a097bb85660e8e8c9.mp3" length="96398651" type="audio/mpeg" />
-    </item>
-    
-    <item>
-      <title>Rock'N'Roll w/GW&amp;F</title>
-      <description>Let loose the dogs of war as we welcome our first official guest, and Olympic-Wrestler Joe Rau! We discuss how the most radical genre of music has affected our lives, we welcome a couple rock legends, and play a game comparing Xander's poetry to rock lyrics. Roll into the abyss with us, if it isn't too much of a bother!</description>
-      <pubDate>Wed, 28 Feb 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-3-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822296_0714fbb0f97238409230.mp3" length="109427779" type="audio/mpeg" />
-    </item>
-    
-    <item>
-      <title>Cafeteria Food w/GW&amp;F</title>
-      <description>They had to feed us everyday at school, but did it have to be so gross? We discuss the worst foods we were served, we play some guessing games, and we try a classified 'food item' from our friends in New Mexico. Take this episode on an empty stomach plz.</description>
-      <pubDate>Tue, 27 Feb 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-2-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822265_df1c6e2e015a37e90a2a.mp3" length="88968825" type="audio/mpeg" />
-    </item>
-    
-    <item>
-      <title>The Trailer w/GW&amp;F</title>
-      <description>Just a little taste of the characters and the HEART we bring to the audio medium. You can expect art like this and better every Wednesday.</description>
-      <pubDate>Wed, 21 Feb 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-1-unique-id</guid>
-      <enclosure url="https://media.postfun.org/podcasts/gwf/1718822239_04cee219d631fd1664a4.mp3" length="5262215" type="audio/mpeg" />
-    </item>
-  </channel>
-</rss>
+      <enclosure url="
