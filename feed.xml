@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
-    <title>w/ Grease, Wind, & Fire</title>
-    <description>w/ Grease, Wind, & Fire is an improv comedy hour that covers a new subject each week with strange characters, games, and stories. EmmaLou, Connor, Kevin, & Xander will hold your hands as they take you deep into their goofy little minds to show you a better, more funny world. New episodes every Wednesday!</description>
+    <title>w/ Grease, Wind, &amp; Fire</title>
+    <description>w/ Grease, Wind, &amp; Fire is an improv comedy hour that covers a new subject each week with strange characters, games, and stories. EmmaLou, Connor, Kevin, &amp; Xander will hold your hands as they take you deep into their goofy little minds to show you a better, more funny world. New episodes every Wednesday!</description>
     <language>en-us</language>
     <link>https://postfun.github.io/gwf/feed.xml</link>
     <itunes:image href="https://s3.us-east-1.amazonaws.com/media.postfun.org/podcasts/gwf/cover.png" />
-    <itunes:author>Grease, Wind, & Fire</itunes:author>
+    <itunes:author>Grease, Wind, &amp; Fire</itunes:author>
     <itunes:explicit>false</itunes:explicit>
 
     <!-- Duplicate this <item> block for each episode -->
     <item>
-      <title>The Trailer w/GW&F</title>
+      <title>The Trailer w/GW&amp;F</title>
       <description>Just a little taste of the characters and the HEART we bring to the audio medium. You can expect art like this and better every Wednesday.</description>
       <pubDate>Mon, 21 Feb 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-1-unique-id</guid>
