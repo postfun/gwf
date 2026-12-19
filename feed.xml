@@ -4,7 +4,7 @@
     <title>w/ Grease, Wind, &amp; Fire</title>
     <description>w/ Grease, Wind, &amp; Fire is an improv comedy hour that covers a new subject each week with strange characters, games, and stories. EmmaLou, Connor, Kevin, &amp; Xander will hold your hands as they take you deep into their goofy little minds to show you a better, more funny world. New episodes every Wednesday!</description>
     <language>en-us</language>
-    <link>https://postfun.github.io/gwf/feed.xml</link>
+    <link>https://postfun.github.io/gwf/index.html</link>
     <itunes:image href="https://s3.us-east-1.amazonaws.com/media.postfun.org/podcasts/gwf/cover.png" />
     <itunes:author>Grease, Wind, &amp; Fire</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -13,7 +13,7 @@
       <title>Rock'N'Roll w/GW&amp;F</title>
       <description>Let loose the dogs of war as we welcome our first official guest, and Olympic-Wrestler Joe Rau! We discuss how the most radical genre of music has affected our lives, we welcome a couple rock legends, and play a game comparing Xander's poetry to rock lyrics. Roll into the abyss with us, if it isn't too much of a bother!</description>
       <pubDate>Thu, 28 Feb 2024 12:00:00 +0000</pubDate>
-      <guid isPermaLink="false">episode-2-unique-id</guid>
+      <guid isPermaLink="false">episode-3-unique-id</guid>
       <enclosure url="https://s3.us-east-1.amazonaws.com/media.postfun.org/podcasts/gwf/1718822296_0714fbb0f97238409230.mp3" length="109427779" type="audio/mpeg" />
     </item>
     
