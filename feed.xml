@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <atom:link href="https://postfun.github.io/gwf/feed.xml"
-               rel="self"
-               type="application/rss+xml" />
-
+    <title>w/ Grease, Wind, &amp; Fire</title>
+    <description>w/ Grease, Wind, &amp; Fire is an improv comedy hour that covers a new subject each week with strange characters, games, and stories. EmmaLou, Connor, Kevin, &amp; Xander will hold your hands as they take you deep into their goofy little minds to show you a better, more funny world. New episodes every Wednesday!</description>
+    <language>en-us</language>
+    <link>https://postfun.github.io/gwf/index.html</link>
+    <atom:link href="https://postfun.github.io/gwf/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://media.postfun.org/podcasts/gwf/cover.png" />
+    <itunes:author>Grease, Wind, &amp; Fire</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Comedy" />
     <itunes:owner>
@@ -17,7 +18,7 @@
 
     <item>
       <title>ShowBiz w/GW&amp;F</title>
-      <description>We take it to good ol' Hollyweird in our minds as we discuss everything that we love about the industry.  We meetsome old friends, some new friends, and we even scat, don't be crass.</description>
+      <description>We take it to good ol' Hollyweird in our minds as we discuss everything that we love about the industry. We meet some old friends, some new friends, and we even scat, don't be crass.</description>
       <pubDate>Wed, 24 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-11-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822460_5d19961efaf4908c93d9.mp3" length="92782529" type="audio/mpeg" />
@@ -42,12 +43,12 @@
     <item>
       <title>Road Trip w/GW&amp;F</title>
       <description>We take to the open road---spiritually---to discuss our favorite good ol' fashioned family activity, road trips! We discuss our favorite road trip snacks and destinations, we meet a Long-Haul Trucker, and take a journey into the land of Spec Scripts at everyone but Connor's dismay. If we get lost we may call you for directions, it'll just be from an unknown number.</description>
-      <pubDate>Wed, 3 Apr 2024 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 03 Apr 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-8-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822405_5c743e859f688b47568d.mp3" length="102029057" type="audio/mpeg" />
     </item>
     
-   <item>
+    <item>
       <title>Dreams w/GW&amp;F</title>
       <description>Throw back some NyQuil and come on a journey with us. We'll take you deep into our subconcious as we discuss dreams, sleep paralysis demons, reoccurring nightmares, interpretations, and even a frank discussion between friends. Now, that's the dream! Join the dreamscape just this once...</description>
       <pubDate>Wed, 27 Mar 2024 12:00:00 +0000</pubDate>
@@ -63,7 +64,7 @@
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822366_a6ddd58a06ccefe418b6.mp3" length="90709517" type="audio/mpeg" />
     </item>
     
-   <item>
+    <item>
       <title>Pets w/GW&amp;F</title>
       <description>CATS. DOGS. RATS. FROGS. BIRDS. MICE. CHINCHILLAS. BITES. CUDDLES. RUBBINGS. SNUGGLES. PETTING. Sorry, it's about pets, I realized that rhymed at first and then I went too far. We talk our past furry friends, interview the worlds oldest hamster, Snoopy, and meet an all new creature courtesy of our friends in New Mexico.</description>
       <pubDate>Wed, 13 Mar 2024 12:00:00 +0000</pubDate>
@@ -74,7 +75,7 @@
     <item>
       <title>The Ocean w/GW&amp;F</title>
       <description>We've taken to the sea this week to discuss the best and most interesting parts of the ocean. From many miles below the surface, within a submarine, we chat about monsters, tragedies, hauntings, and even destiny. An old french ghost couldn't hate this episode if they tried, that's a guarantee!</description>
-      <pubDate>Wed, 6 Mar 2024 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 06 Mar 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-4-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822325_303a097bb85660e8e8c9.mp3" length="96398651" type="audio/mpeg" />
     </item>
@@ -82,7 +83,7 @@
     <item>
       <title>Rock'N'Roll w/GW&amp;F</title>
       <description>Let loose the dogs of war as we welcome our first official guest, and Olympic-Wrestler Joe Rau! We discuss how the most radical genre of music has affected our lives, we welcome a couple rock legends, and play a game comparing Xander's poetry to rock lyrics. Roll into the abyss with us, if it isn't too much of a bother!</description>
-      <pubDate>Thu, 28 Feb 2024 12:00:00 +0000</pubDate>
+      <pubDate>Wed, 28 Feb 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-3-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822296_0714fbb0f97238409230.mp3" length="109427779" type="audio/mpeg" />
     </item>
@@ -90,7 +91,7 @@
     <item>
       <title>Cafeteria Food w/GW&amp;F</title>
       <description>They had to feed us everyday at school, but did it have to be so gross? We discuss the worst foods we were served, we play some guessing games, and we try a classified 'food item' from our friends in New Mexico. Take this episode on an empty stomach plz.</description>
-      <pubDate>Wed, 27 Feb 2024 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 27 Feb 2024 12:00:00 +0000</pubDate>
       <guid isPermaLink="false">episode-2-unique-id</guid>
       <enclosure url="https://media.postfun.org/podcasts/gwf/1718822265_df1c6e2e015a37e90a2a.mp3" length="88968825" type="audio/mpeg" />
     </item>
