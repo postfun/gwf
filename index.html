@@ -66,22 +66,20 @@
             An improv comedy hour that covers a new subject each week with strange characters, games, and stories. EmmaLou, Connor, Kevin, &amp; Xander will hold your hands as they take you deep into their goofy little minds to show you a better, more funny world.
           </p>
 
-          <!-- Temporary Hosting Notice -->
-          <div class="bg-amber-100/80 border border-amber-300/80 text-amber-950 rounded-xl px-4 py-3 text-xs sm:text-sm mb-6">
-            This page is temporarily hosting the <strong>w/ Grease, Wind, &amp; Fire</strong> RSS feed. Add the feed URL below to your favorite podcast app to subscribe.
-          </div>
-
           <!-- Primary Action Buttons -->
           <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
             <a
-              href="https://postfun.github.io/gwf/feed.xml"
+              href="https://pod.link/aHR0cHM6Ly9wb3N0ZnVuLmdpdGh1Yi5pby9nd2YvZmVlZC54bWw"
+              target="_blank"
+              rel="noopener noreferrer"
               class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeHover text-brandCream font-bold px-5 py-3 rounded-xl shadow-md transition-colors text-sm"
             >
-              <!-- RSS Icon -->
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19.01 7.38 20 6.18 20C4.98 20 4 19.01 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1Z"/>
+              <!-- Headphones Icon -->
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 18v-6a9 9 0 0118 0v6" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z" />
               </svg>
-              RSS Feed
+              <span>Listen anywhere</span>
             </a>
 
             <button
@@ -91,10 +89,10 @@
               class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-brandCream font-semibold px-5 py-3 rounded-xl shadow-md transition-colors text-sm cursor-pointer"
             >
               <!-- Copy Icon -->
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
               </svg>
-              <span id="copyBtnText">Copy Feed URL</span>
+              <span id="copyBtnText">Copy RSS Feed</span>
             </button>
 
             <a
@@ -116,7 +114,7 @@
 
       <!-- Contact Footer Strip -->
       <div class="bg-slate-900/5 border-t border-slate-900/10 px-6 py-4 flex flex-wrap items-center justify-center sm:justify-between gap-3 text-xs sm:text-sm text-slate-700">
-        <span>Originally published on <strong>Post-Fun</strong> &bull; 11 episodes</span>
+        <span>Originally published by <a href="https://postfun.org" target="_blank" rel="noopener noreferrer" class="font-semibold text-brandBlue hover:underline">Post-Fun Podcasts</a></span>
         <div class="flex flex-wrap items-center gap-4">
           <a href="mailto:greasewindfire@gmail.com" class="font-semibold text-brandBlue hover:underline">
             greasewindfire@gmail.com
@@ -322,7 +320,7 @@
         feedback.classList.remove('hidden');
 
         setTimeout(() => {
-          btnText.textContent = 'Copy Feed URL';
+          btnText.textContent = 'Copy RSS Feed';
           feedback.classList.add('hidden');
         }, 3000);
       } catch (err) {
